@@ -1,4 +1,4 @@
-const BASE = "/api";
+const BASE = import.meta.env.VITE_API_BASE || "/api";
 
 // The admin session token (JWT) issued by POST /api/auth/login. Kept in
 // memory plus sessionStorage (not localStorage) so a logged-in organizer
